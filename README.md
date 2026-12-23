@@ -6,16 +6,16 @@ I build practical web applications with clean interfaces and useful features. My
 
 ## 🚀 What I'm working with
 
-- **Languages:** C#, JavaScript, TypeScript, HTML, CSS
+- **Languages:** C#, JavaScript, HTML, CSS
 - **Frontend:** React, Vite, Tailwind CSS, Bootstrap
-- **Backend:** Node.js, Express.js, ASP.NET / .NET
-- **Database:** MongoDB, Firebase
-- **Tools:** Git, GitHub, REST APIs, WebRTC
+- **Backend:**  ASP.NET / .NET
+- **Database:** MongoDB, Firebase,SQL Server
+- **Tools:** Git, GitHub, REST APIs
 
 ## 🛠️ Featured projects
 
 ### [JivanSathi](https://github.com/Ashokak126/JivanSathi)
-A mobile-first social networking PWA with posts, stories, reels, private circles, real-time messaging, and WebRTC audio/video calls.
+A mobile-first social networking PWA with posts, stories, reels, private circles, real-time messaging, and  audio/video calls.
 
 ### [SmartAgriX](https://github.com/Ashokak126/SmartagriX)
 A MERN marketplace and farmer-support platform with role-based dashboards, secure authentication, and practical agricultural workflows.
