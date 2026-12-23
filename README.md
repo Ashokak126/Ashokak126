@@ -2,7 +2,7 @@
 
 **B.Tech Computer Science graduate (2026) | Full-stack Developer | C#, .NET & MERN**
 
-I build practical web applications with clean interfaces and useful features. My current focus is growing as a .NET full-stack developer while strengthening JavaScript, React, and backend fundamentals.
+I build practical web applications with clean interfaces and useful features. My current focus is growing as a .NET full-stack developer while strengthening JavaScript, React,and backend fundamentals.
 
 ## 🚀 What I'm working with
 
