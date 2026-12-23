@@ -12,7 +12,7 @@ I’m building my skills through daily practice and hands-on projects. I have a 
 
 ## Technologies
 
-**Learning and building with:** C#, .NET, JavaScript, TypeScript  
+**Learning and building with:** C#, .NET, JavaScript  
 **MERN fundamentals:** MongoDB, Express, React, Node.js
 
 ## Selected repositories
